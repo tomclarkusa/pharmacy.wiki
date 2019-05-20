@@ -1,0 +1,46 @@
+<p>Being a pharmacist is an incredibly important and high-pressure job. The ideal candidate not only has all of the necessary levels of education, but they also have a tried and tested reputation to work well under pressure.</p>
+<p>In certain jobs, mistakes can happen and it's no big deal, but this isn't true of pharmacists. In this line of work, a mistake could cost someone their life.</p>
+<p>That's why it's important that you hire the right candidate. Here are 10 tips for interviewing someone for a pharmacist position.</p>
+<h2>1. Take Notes During the Interview</h2>
+<p>This is especially important if you're interviewing a lot of candidates in a single day. It's easy to get facts and people mixed up, and this could lead to some embarrassing mistakes in the future.</p>
+<p>Avoid this by taking notes down about every candidate. Make sure you write down any details you think might be important later.</p>
+<p>When you have detailed notes, you'll be able to compare candidates side by side a lot more easily. You should consider using some kind of app such as Google Docs, which makes it incredibly easy to store and share all your notes.</p>
+<p>Handwritten notes can get lost, muddled up, or they might end up just being illegible. You won't have this problem with Google Docs.</p>
+<p>Some might suggest recording interviews so you can refer back to them later rather than take notes. Listening back to interviews can be somewhat time-consuming though, and some candidates might not be comfortable with being recorded.</p>
+<p>It's best to get a good setup going for taking notes so you can <a href="https://github.blog/2019-04-10-save-setup-time-with-github-classroom-and-probot/">save some time</a>.</p>
+<h2>2. Choose Your Questions Beforehand</h2>
+<p>If you want to conduct a professional interview, you should consider writing all of your questions out beforehand. Of course, you might go off script a little if the candidate talks about something that requires further questions, but you should never just wing the entire interview.</p>
+<p>The candidate is interviewing you just as much as you're interviewing them. If you're not prepared, it doesn't really come off very well for you or your pharmacy.</p>
+<p>When you present yourself as assertive, prepared, and knowledgeable, you position your pharmacy as an attractive place to work at. How you act at the interview will show the candidates how their potential employer handles situations.</p>
+<h2>3. Ask About Short-Term Roles</h2>
+<p>When you look at the potential employee's resume, do you see any jobs they haven't stayed at for very long? You should definitely ask about any roles that the candidate only held for less than two years. Sometimes, this can indicate there are issues with the worker, but other times, there will be a reasonable explanation.</p>
+<p>Make sure you ask about these roles, as it takes time for someone to become a competent pharmacist. You don't want to waste your time on a candidate who's going to leave. <a href="https://www.ultimatemedical.edu/blog/whats-it-like-to-be-pharmacy-technician/">This career</a> isn't something you do in the short term, so you need someone who's going to be dedicated to the role.</p>
+<p>During the interview, you should ask the candidates what their long-term goals are. For example, where do they see themselves in five years? What do they hope to achieve at your pharmacy? By asking these sorts of questions, you can get a better feel for whether or not they're a good fit.</p>
+<h2>4. Make Sure You're Both on the Same Page About Salary</h2>
+<p>Nothing else about an interview really matters if you're not on the same page about the salary you both expect. It's vital that you find out how much each and every candidate expects to make.</p>
+<p>Make sure you ask about their salary expectations. If they're making more at their current job, it's unlikely that they'll want to earn less money working with you. However, this isn't always the case. If they've just graduated, or your pharmacy has a good reputation, some candidates are willing to work for the same salary, or even less. Getting a good foundation to their career is essential, so some novice pharmacists are willing to take lower pay in order to get their careers going.</p>
+<h2>5. Get Specific Details</h2>
+<p>Unfortunately, for you as an interviewer, a lot of people like to embellish details in order to make themselves look better. In a lot of interview situations, it's easy to catch people doing this. All you need to do is ask for specifics.</p>
+<p>When someone's making up things like dates and numbers, they often won't be able to recall them later in the interview. This is where notetaking can certainly come in handy.</p>
+<p>You should also ask about the specific details a few times, but spaced out throughout the interview. If they're telling the truth, the candidates will be able to answer the questions confidently and consistently. But if they've made something up, they may stumble or have some mismatching details.</p>
+<h2>6. Create a Good Job Description</h2>
+<p>You can save yourself a lot of time in the long run by investing a decent amount of time into <a href="https://www.indeed.com/hire/how-to-write-a-job-description">writing the perfect job description</a>. Your job description should focus on what's important to be successful in the role, but it shouldn't over-describe it. Be very clear about what the role entails, the hours expected, and any other specifics that you feel that are vital. </p>
+<p>It's an unfortunate fact of life that people are going to apply for jobs they're not qualified for, no matter how good your job advertisement is. Be prepared to weed out these unqualified candidates early on in the process.</p>
+<p>When you put some time and effort into your job ad, it can save both you and your candidates' time. It can save you from hiring someone who's not a good fit at your pharmacy and having to go through the hiring process again.</p>
+<h2>7. Be a Good Listener</h2>
+<p>When you conduct an interview, the potential employee is often going to feel quite nervous, whereas you'll feel more relaxed and confident. This can lead to you taking over the conversation and talking a lot more than the candidate.</p>
+<p>Obviously, if you're trying to find the ideal new pharmacist, this isn't very ideal. Make sure you listen closely to what the candidate has to say and don't take over the conversation too much.</p>
+<p>When you show you can be a good listener and that you let others take the floor when appropriate, you show that you're a <a href="https://github.blog/2019-03-30-leader-spotlight-melissa-fabros/">good leader</a> in the workplace.</p>
+<h2>8. Have a Process</h2>
+<p>When you interview candidates to work at your pharmacy, you need to have an established interview process. If you wing it and make things up as you go along, it's going to be a lot more difficult for you to compare candidates to one another since every interview will have different information. When you use a more standardized interview format, it'll be easier for you to compare candidates side by side.</p>
+<p>Consider printing out a table with questions and concerns on one side, and blank spaces on the other. When you fill this out for every candidate, it'll be easy to thumb through and look at answers to specific questions.</p>
+<h2>9. Ask Follow-Up Questions</h2>
+<p>In an interview situation, you're going to hear a lot of pre-prepared and rehearsed answers. If you want to get a greater understanding of who a candidate is, you need to ask some follow-up questions that help you to determine if there's any actual substance to these rehearsed answers.</p>
+<h2>10. Ask Legal Interview Questions</h2>
+<p>You need to take care during a job interview that you don't ask any <a href="https://www.thebalancecareers.com/job-interview-questions-that-are-illegal-1918488">illegal interview questions</a>. If you ask the wrong kinds of questions, you open yourself up for a potential lawsuit.</p>
+<p>Some of the questions that are considered to be illegal are fairly obvious, but others, not so much. For example, you should never ask someone about their country of origin or birthplace, and you're not allowed to ask at what age someone plans to retire.</p>
+<p>Take the time to read up on legally acceptable interview practices if you want to avoid a lawsuit from the U.S. Equal Employment Opportunity Commission.</p>
+<h2>Use Our Tips for Interviewing Someone for Success</h2>
+<p>As you can see, there's a lot for you to consider if you want to find the ideal candidate for your pharmacy. Make sure you take the time to get things right in the interview process.</p>
+<p>It might seem like a lot of work, but think of how much work you'll have to deal with if you hire the wrong candidate. Keep our 10 tips for interviewing someone in mind when you're interviewing a candidate and you'll have a better chance at a successful hiring process.</p>
+<p>If your pharmacy's website needs a development platform, then <a href="https://github.com/join?source=header-home">sign up</a> with us now.</p>
